@@ -3,11 +3,11 @@
 https://github.com/toddm92/aws.wiki.git
 
 ### S3
-### List buckets
+#### List buckets
 
 aws s3 ls
 
-### Bucket location
+#### Bucket location
 
 aws s3api get-bucket-location --bucket <bucket-name>
 Logging status
